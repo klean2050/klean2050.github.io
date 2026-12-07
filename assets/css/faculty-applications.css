@@ -90,6 +90,29 @@
   color:var(--muted);
   font-size:12px;
 }
+.application-papers {
+  max-width:1040px;
+  margin:38px auto 0;
+}
+.application-papers-heading {
+  display:flex;
+  align-items:center;
+  gap:22px;
+  margin-bottom:24px;
+}
+.application-papers-heading:after {
+  content:"";
+  height:1px;
+  background:var(--line);
+  flex:1;
+}
+.application-papers .reference-number {
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.application-papers .paper:last-child {
+  margin-bottom:0;
+}
 @media(max-width:700px) {
   .applications-main.wrap {
     width:calc(100% - 40px);
