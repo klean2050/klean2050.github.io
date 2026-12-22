@@ -32,7 +32,7 @@
 .applications-table td {
   padding:18px 12px;
   border-bottom:1px solid var(--line);
-  vertical-align:top;
+  vertical-align:middle;
 }
 .applications-table thead th {
   padding-top:14px;
@@ -86,7 +86,6 @@
 }
 .not-linked {
   display:block;
-  margin-top:4px;
   color:var(--muted);
   font-size:12px;
 }
